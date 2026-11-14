@@ -1,0 +1,5 @@
+# Vim swap files
+*.swp
+
+# Notes' template (working copy, not published) 
+_template.md
