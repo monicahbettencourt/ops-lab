@@ -1,0 +1,15 @@
+#!/bin/bash
+
+# Description: Displays list of tasks
+
+print_numbered() {
+    local items=("$@")
+    local i=1
+    for item in "${items[@]}"; do
+        echo "$i. $item"
+        ((i++))
+    done
+}
+
+tasks=("Buy pumpkin" "Pet cat" "Learn Bash")
+print_numbered "${tasks[@]}"
