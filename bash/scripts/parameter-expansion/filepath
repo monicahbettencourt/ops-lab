@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# Description: Display different file parts 
+
+filepath="/home/user/report.tar.gz"
+echo "Filepath: ${filepath}"
+
+filename="${filepath##*/}"
+echo "Filename: ${filename}"
+
+directory="${filepath%/*}"
+echo "Directory: ${directory}"
+
+extension="${filename##*.}"
+echo "Extension: ${extension}"
+
+base_name="${filename%%.*}"
+echo "Basename: ${base_name}"
+
