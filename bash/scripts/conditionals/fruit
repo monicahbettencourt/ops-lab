@@ -1,0 +1,21 @@
+#!/bin/bash
+
+# Description: Takes a fruit name and outputs its color
+
+case "$1" in
+    "")
+        echo "Usage: $0 <fruit name>"
+	;;
+    apple)
+        echo "Red"
+        ;;
+    banana)
+        echo "Yellow"
+        ;;
+    kiwi)
+        echo "Brown"
+        ;;
+    *)
+        echo "Unknown fruit"
+        exit 1
+esac
